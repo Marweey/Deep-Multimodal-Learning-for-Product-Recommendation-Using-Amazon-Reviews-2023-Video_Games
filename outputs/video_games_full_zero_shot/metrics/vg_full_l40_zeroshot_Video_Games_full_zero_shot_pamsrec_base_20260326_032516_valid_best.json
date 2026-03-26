@@ -1,0 +1,7 @@
+{
+  "recall@10": 0.11134209915366919,
+  "ndcg@10": 0.059886653852399004,
+  "num_users": 94762,
+  "best_epoch": 34,
+  "run_name": "vg_full_l40_zeroshot_Video_Games_full_zero_shot_pamsrec_base_20260326_032516"
+}

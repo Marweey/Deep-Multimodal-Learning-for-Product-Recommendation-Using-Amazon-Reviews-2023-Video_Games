@@ -1,0 +1,27 @@
+
+# Data caches
+# OS / IDE
+# Outputs
+# Python
+*.pyc
+*.pyd
+*.pyo
+.DS_Store
+.idea/
+.ipynb_checkpoints/
+.venv/
+.vscode/
+Thumbs.db
+__pycache__/
+data/features/graph/
+data/features/image/
+data/features/text/
+data/features/time/
+data/interim/
+data/processed/
+data/raw/image_cache/
+outputs/checkpoints/
+outputs/figures/
+outputs/logs/
+outputs/metrics/
+outputs/tables/

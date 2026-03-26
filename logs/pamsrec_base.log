@@ -1,0 +1,182 @@
+nohup: ignoring input
+[2026-03-23 21:10:54,994] INFO - Starting run: vg_full_l40_Video_Games_full_pamsrec_base_20260323_211054
+[2026-03-23 21:10:54,994] INFO - Device: cuda
+[2026-03-23 21:10:54,994] INFO - Model config: /home/g12/code/proj/proj/configs/model/pamsrec_base_full_l40.yaml
+[2026-03-23 21:10:54,994] INFO - Data config: /home/g12/code/proj/proj/configs/data/video_games_full_l40.yaml
+[2026-03-23 21:10:56,986] INFO - Trainable parameters: 3,805,187
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 21:14:03,157] INFO - Epoch 1 | loss=3.1522 | valid recall@10=0.0478 | valid ndcg@10=0.0248 | 185.51s
+[2026-03-23 21:14:03,245] INFO - New best checkpoint saved at epoch 1
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 21:17:05,041] INFO - Epoch 2 | loss=2.3352 | valid recall@10=0.0618 | valid ndcg@10=0.0318 | 181.79s
+[2026-03-23 21:17:05,150] INFO - New best checkpoint saved at epoch 2
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 21:20:09,664] INFO - Epoch 3 | loss=2.1995 | valid recall@10=0.0704 | valid ndcg@10=0.0368 | 184.51s
+[2026-03-23 21:20:09,821] INFO - New best checkpoint saved at epoch 3
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 21:23:22,503] INFO - Epoch 4 | loss=2.1176 | valid recall@10=0.0758 | valid ndcg@10=0.0397 | 192.68s
+[2026-03-23 21:23:22,659] INFO - New best checkpoint saved at epoch 4
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 21:26:35,680] INFO - Epoch 5 | loss=2.0575 | valid recall@10=0.0811 | valid ndcg@10=0.0421 | 193.02s
+[2026-03-23 21:26:35,779] INFO - New best checkpoint saved at epoch 5
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 21:29:42,908] INFO - Epoch 6 | loss=2.0076 | valid recall@10=0.0837 | valid ndcg@10=0.0439 | 187.13s
+[2026-03-23 21:29:43,066] INFO - New best checkpoint saved at epoch 6
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 21:32:48,135] INFO - Epoch 7 | loss=1.9618 | valid recall@10=0.0859 | valid ndcg@10=0.0449 | 185.07s
+[2026-03-23 21:32:48,310] INFO - New best checkpoint saved at epoch 7
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 21:35:50,954] INFO - Epoch 8 | loss=1.9184 | valid recall@10=0.0885 | valid ndcg@10=0.0463 | 182.64s
+[2026-03-23 21:35:51,102] INFO - New best checkpoint saved at epoch 8
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 21:39:03,133] INFO - Epoch 9 | loss=1.8825 | valid recall@10=0.0902 | valid ndcg@10=0.0474 | 192.03s
+[2026-03-23 21:39:03,299] INFO - New best checkpoint saved at epoch 9
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 21:42:06,919] INFO - Epoch 10 | loss=1.8459 | valid recall@10=0.0927 | valid ndcg@10=0.0488 | 183.62s
+[2026-03-23 21:42:07,058] INFO - New best checkpoint saved at epoch 10
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 21:45:12,285] INFO - Epoch 11 | loss=1.8141 | valid recall@10=0.0943 | valid ndcg@10=0.0496 | 185.22s
+[2026-03-23 21:45:12,403] INFO - New best checkpoint saved at epoch 11
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 21:48:21,206] INFO - Epoch 12 | loss=1.7856 | valid recall@10=0.0979 | valid ndcg@10=0.0514 | 188.80s
+[2026-03-23 21:48:21,317] INFO - New best checkpoint saved at epoch 12
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 21:51:23,043] INFO - Epoch 13 | loss=1.7566 | valid recall@10=0.0981 | valid ndcg@10=0.0521 | 181.72s
+[2026-03-23 21:51:23,161] INFO - New best checkpoint saved at epoch 13
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 21:54:16,603] INFO - Epoch 14 | loss=1.7310 | valid recall@10=0.1003 | valid ndcg@10=0.0530 | 173.44s
+[2026-03-23 21:54:16,691] INFO - New best checkpoint saved at epoch 14
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 21:57:07,981] INFO - Epoch 15 | loss=1.7068 | valid recall@10=0.0993 | valid ndcg@10=0.0520 | 171.29s
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 22:00:02,759] INFO - Epoch 16 | loss=1.6858 | valid recall@10=0.1013 | valid ndcg@10=0.0535 | 174.77s
+[2026-03-23 22:00:02,881] INFO - New best checkpoint saved at epoch 16
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 22:03:04,838] INFO - Epoch 17 | loss=1.6647 | valid recall@10=0.1019 | valid ndcg@10=0.0541 | 181.95s
+[2026-03-23 22:03:04,974] INFO - New best checkpoint saved at epoch 17
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 22:05:58,792] INFO - Epoch 18 | loss=1.6450 | valid recall@10=0.1032 | valid ndcg@10=0.0541 | 173.82s
+[2026-03-23 22:05:58,913] INFO - New best checkpoint saved at epoch 18
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 22:08:53,780] INFO - Epoch 19 | loss=1.6252 | valid recall@10=0.1057 | valid ndcg@10=0.0559 | 174.86s
+[2026-03-23 22:08:53,905] INFO - New best checkpoint saved at epoch 19
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 22:11:46,409] INFO - Epoch 20 | loss=1.6079 | valid recall@10=0.1060 | valid ndcg@10=0.0561 | 172.50s
+[2026-03-23 22:11:46,526] INFO - New best checkpoint saved at epoch 20
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 22:14:41,393] INFO - Epoch 21 | loss=1.5905 | valid recall@10=0.1051 | valid ndcg@10=0.0556 | 174.86s
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 22:17:34,409] INFO - Epoch 22 | loss=1.5734 | valid recall@10=0.1065 | valid ndcg@10=0.0568 | 173.01s
+[2026-03-23 22:17:34,531] INFO - New best checkpoint saved at epoch 22
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 22:20:36,208] INFO - Epoch 23 | loss=1.5596 | valid recall@10=0.1061 | valid ndcg@10=0.0566 | 181.67s
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 22:23:33,799] INFO - Epoch 24 | loss=1.5416 | valid recall@10=0.1060 | valid ndcg@10=0.0564 | 177.59s
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 22:26:28,884] INFO - Epoch 25 | loss=1.5285 | valid recall@10=0.1084 | valid ndcg@10=0.0579 | 175.08s
+[2026-03-23 22:26:29,034] INFO - New best checkpoint saved at epoch 25
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 22:29:31,743] INFO - Epoch 26 | loss=1.5136 | valid recall@10=0.1078 | valid ndcg@10=0.0574 | 182.71s
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 22:32:38,789] INFO - Epoch 27 | loss=1.5016 | valid recall@10=0.1094 | valid ndcg@10=0.0585 | 187.04s
+[2026-03-23 22:32:38,907] INFO - New best checkpoint saved at epoch 27
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 22:35:48,112] INFO - Epoch 28 | loss=1.4881 | valid recall@10=0.1088 | valid ndcg@10=0.0580 | 189.20s
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 22:38:58,882] INFO - Epoch 29 | loss=1.4751 | valid recall@10=0.1102 | valid ndcg@10=0.0587 | 190.76s
+[2026-03-23 22:38:59,041] INFO - New best checkpoint saved at epoch 29
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 22:42:04,334] INFO - Epoch 30 | loss=1.4614 | valid recall@10=0.1101 | valid ndcg@10=0.0588 | 185.29s
+[2026-03-23 22:42:04,455] INFO - New best checkpoint saved at epoch 30
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 22:45:06,326] INFO - Epoch 31 | loss=1.4493 | valid recall@10=0.1101 | valid ndcg@10=0.0588 | 181.87s
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 22:48:17,166] INFO - Epoch 32 | loss=1.4370 | valid recall@10=0.1107 | valid ndcg@10=0.0592 | 190.84s
+[2026-03-23 22:48:17,262] INFO - New best checkpoint saved at epoch 32
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 22:51:26,537] INFO - Epoch 33 | loss=1.4227 | valid recall@10=0.1099 | valid ndcg@10=0.0590 | 189.27s
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 22:54:33,345] INFO - Epoch 34 | loss=1.4143 | valid recall@10=0.1098 | valid ndcg@10=0.0589 | 186.80s
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 22:57:41,094] INFO - Epoch 35 | loss=1.4033 | valid recall@10=0.1096 | valid ndcg@10=0.0587 | 187.75s
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 23:00:50,433] INFO - Epoch 36 | loss=1.3914 | valid recall@10=0.1097 | valid ndcg@10=0.0591 | 189.34s
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 23:03:58,953] INFO - Epoch 37 | loss=1.3798 | valid recall@10=0.1087 | valid ndcg@10=0.0582 | 188.52s
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 23:07:06,109] INFO - Epoch 38 | loss=1.3697 | valid recall@10=0.1107 | valid ndcg@10=0.0596 | 187.15s
+[2026-03-23 23:07:06,230] INFO - New best checkpoint saved at epoch 38
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 23:10:18,053] INFO - Epoch 39 | loss=1.3569 | valid recall@10=0.1102 | valid ndcg@10=0.0591 | 191.82s
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 23:13:28,355] INFO - Epoch 40 | loss=1.3468 | valid recall@10=0.1106 | valid ndcg@10=0.0595 | 190.30s
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 23:16:35,941] INFO - Epoch 41 | loss=1.3359 | valid recall@10=0.1103 | valid ndcg@10=0.0591 | 187.58s
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 23:19:46,755] INFO - Epoch 42 | loss=1.3262 | valid recall@10=0.1095 | valid ndcg@10=0.0588 | 190.81s
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 23:22:57,391] INFO - Epoch 43 | loss=1.3173 | valid recall@10=0.1101 | valid ndcg@10=0.0591 | 190.63s
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 23:26:07,442] INFO - Epoch 44 | loss=1.3056 | valid recall@10=0.1099 | valid ndcg@10=0.0590 | 190.05s
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 23:29:16,226] INFO - Epoch 45 | loss=1.2961 | valid recall@10=0.1094 | valid ndcg@10=0.0588 | 188.78s
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 23:32:22,560] INFO - Epoch 46 | loss=1.2863 | valid recall@10=0.1101 | valid ndcg@10=0.0592 | 186.33s
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 23:35:30,061] INFO - Epoch 47 | loss=1.2760 | valid recall@10=0.1099 | valid ndcg@10=0.0591 | 187.50s
+/opt/anaconda3/envs/g12proj/lib/python3.11/site-packages/torch/autograd/graph.py:825: UserWarning: cuDNN SDPA backward got grad_output.strides() != output.strides(), attempting to materialize a grad_output with matching strides... (Triggered internally at ../aten/src/ATen/native/cudnn/MHA.cpp:674.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[2026-03-23 23:38:39,940] INFO - Epoch 48 | loss=1.2664 | valid recall@10=0.1103 | valid ndcg@10=0.0591 | 189.88s
+[2026-03-23 23:38:39,940] INFO - Early stopping triggered after 10 unimproved epochs.
+/home/g12/code/proj/proj/src/train/trainer.py:445: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(paths.checkpoint, map_location=device)
+[2026-03-23 23:39:17,376] INFO - Best epoch: 38 | valid={'recall@10': 0.11066672294801713, 'ndcg@10': 0.059581344693282995, 'num_users': 94762}
+[2026-03-23 23:39:17,376] INFO - Test metrics: {'recall@10': 0.09540744180156603, 'ndcg@10': 0.05107561330455387, 'num_users': 94762}
+{'run_name': 'vg_full_l40_Video_Games_full_pamsrec_base_20260323_211054', 'best_epoch': 38, 'best_valid_metrics': {'recall@10': 0.11066672294801713, 'ndcg@10': 0.059581344693282995, 'num_users': 94762}, 'test_metrics': {'recall@10': 0.09540744180156603, 'ndcg@10': 0.05107561330455387, 'num_users': 94762}, 'history_csv': '/home/g12/code/proj/proj/outputs/video_games_full/metrics/vg_full_l40_Video_Games_full_pamsrec_base_20260323_211054_history.csv', 'checkpoint': '/home/g12/code/proj/proj/outputs/video_games_full/checkpoints/vg_full_l40_Video_Games_full_pamsrec_base_20260323_211054.pt', 'log_file': '/home/g12/code/proj/proj/outputs/video_games_full/logs/vg_full_l40_Video_Games_full_pamsrec_base_20260323_211054.log', 'config_snapshot': '/home/g12/code/proj/proj/outputs/video_games_full/logs/vg_full_l40_Video_Games_full_pamsrec_base_20260323_211054.resolved.yaml'}

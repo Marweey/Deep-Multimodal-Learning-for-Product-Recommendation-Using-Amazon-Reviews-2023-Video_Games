@@ -1,0 +1,14 @@
+{
+  "encoder_name": "ViT-B-32",
+  "pretrained_tag": "laion2b_s34b_b79k",
+  "device": "cuda",
+  "embedding_dim": 512,
+  "num_items_plus_pad": 25613,
+  "num_items_with_image_ref": 25611,
+  "num_download_ok": 25606,
+  "num_encoded_ok": 25606,
+  "image_ref_coverage_over_items": 0.9999609558019679,
+  "encoded_coverage_over_items": 0.999765734811807,
+  "manifest_path": "data/interim/video_games_full/image_manifest.parquet",
+  "note": "正式版 image cache：使用 CLIP/open_clip 对 MAIN/first available image 做离线编码。"
+}

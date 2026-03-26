@@ -1,0 +1,7 @@
+{
+  "recall@10": 0.0761803254469091,
+  "ndcg@10": 0.040038040375629295,
+  "num_users": 94762,
+  "best_epoch": 40,
+  "run_name": "vg_full_l40_Video_Games_full_sasrec_id_20260322_204508"
+}

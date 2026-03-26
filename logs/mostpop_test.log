@@ -1,0 +1,2 @@
+nohup: ignoring input
+{'recall@10': 0.024915050336632827, 'ndcg@10': 0.012567552027517687, 'num_users': 94762}

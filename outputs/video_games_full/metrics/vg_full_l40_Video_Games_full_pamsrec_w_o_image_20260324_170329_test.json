@@ -1,0 +1,10 @@
+{
+  "recall@10": 0.09351849897638294,
+  "ndcg@10": 0.05039338530380167,
+  "num_users": 94762,
+  "run_name": "vg_full_l40_Video_Games_full_pamsrec_w_o_image_20260324_170329",
+  "best_epoch": 47,
+  "best_valid_metric_name": "ndcg@10",
+  "best_valid_metric_value": 0.058494923264877145,
+  "num_parameters": 3805187
+}

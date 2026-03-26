@@ -1,0 +1,6 @@
+row_idx,user_id,target_item_id,target_title,target_train_freq,PAMSRecBase_rank,SASRecID_rank,seq_len,prefix_item_ids
+22572,44776,24702,Star Wars Armada Imperial Light Cruiser EXPANSION PACK | Miniatures Battle Game | Strategy Game for Adults and Teens | Ages 14+ | 2 Players | Avg. Playtime 2 Hours | Made by Fantasy Flight Games,2,1,428,5,"[1633, 1641, 15393, 7455, 16191]"
+52392,80428,25019,JP CELICA AMIIBO ACCESSORY [NINTENDO],3,3,62,21,"[5312, 3416, 1558, 4985, 5523, 1842, 1306, 22562, 11120, 5172, 7828, 6033, 7774, 5330, 568, 4843, 10724, 171, 20556, 408, 14328]"
+51532,34286,21235,Snowy: Lunch Rush [Download],3,5,402,6,"[16596, 6248, 23997, 23998, 15945, 5403]"
+3638,74922,24507,Sing It - Playstation 3,3,7,1068,10,"[8732, 5123, 371, 1979, 4059, 166, 5777, 2452, 5774, 12522]"
+91378,91180,20100,OSTENT Durable Joypad Bracket Holder Case Hand Grip Handle for Sony PSV PS Vita 1000 PCH-1000 Color Blue,3,9,6550,4,"[23066, 14521, 15726, 4270]"

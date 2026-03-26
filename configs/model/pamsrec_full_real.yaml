@@ -1,0 +1,39 @@
+experiment:
+  model_name: pamsrec_full
+  data_config: configs/data/video_games_dev_image_real.yaml
+
+model:
+  model_name: pamsrec_full
+  d_model: 128
+  num_heads: 2
+  num_layers: 2
+  dropout: 0.2
+  backbone: sasrec
+  use_text: true
+  use_image: true
+  use_gate: true
+  use_graph: true
+  use_rating: true
+  use_time: true
+  num_rating_buckets: 6
+  num_time_buckets: 7
+
+train:
+  batch_size: 64
+  epochs: 20
+  lr: 0.0003
+  weight_decay: 0.00001
+  num_negatives: 50
+  patience: 4
+  seed: 42
+  early_stop_metric: ndcg@10
+  num_workers: 0
+  mixed_precision: false
+  gradient_clip_norm: 1.0
+  cpu_num_threads: 1
+  lambda_graph: 0.0005
+
+eval:
+  topk: 10
+  batch_size: 64
+  candidate_chunk_size: 2048

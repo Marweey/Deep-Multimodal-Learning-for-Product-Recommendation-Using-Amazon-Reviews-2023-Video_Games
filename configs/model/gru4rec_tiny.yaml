@@ -1,0 +1,30 @@
+experiment:
+  model_name: gru4rec
+  data_config: configs/data/tiny_cpu.yaml
+model:
+  model_name: gru4rec
+  backbone: gru4rec
+  d_model: 16
+  num_layers: 1
+  dropout: 0.1
+  use_text: false
+  use_image: false
+  use_gate: false
+  use_graph: false
+  use_rating: false
+  use_time: false
+train:
+  batch_size: 2
+  epochs: 2
+  lr: 0.001
+  weight_decay: 1.0e-05
+  num_negatives: 2
+  patience: 1
+  seed: 42
+  num_workers: 0
+  mixed_precision: false
+  cpu_num_threads: 1
+eval:
+  topk: 10
+  batch_size: 2
+  candidate_chunk_size: 64

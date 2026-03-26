@@ -1,0 +1,105 @@
+[2026-03-25 23:52:19,343] INFO - Starting run: vg_full_l40_zeroshot_Video_Games_full_zero_shot_sasrec_text_image_20260325_235219
+[2026-03-25 23:52:19,343] INFO - Device: cuda
+[2026-03-25 23:52:19,343] INFO - Model config: /home/g12/code/proj/proj/configs/model/sasrec_text_image_full_l40.yaml
+[2026-03-25 23:52:19,343] INFO - Data config: /home/g12/code/proj/proj/configs/data/video_games_full_l40_zero_shot.yaml
+[2026-03-25 23:52:21,402] INFO - Trainable parameters: 3,805,187
+[2026-03-25 23:55:34,338] INFO - Epoch 1 | loss=4.8896 | valid recall@10=0.0290 | valid ndcg@10=0.0156 | 192.26s
+[2026-03-25 23:55:34,418] INFO - New best checkpoint saved at epoch 1
+[2026-03-25 23:58:42,619] INFO - Epoch 2 | loss=2.8642 | valid recall@10=0.0375 | valid ndcg@10=0.0192 | 188.20s
+[2026-03-25 23:58:42,733] INFO - New best checkpoint saved at epoch 2
+[2026-03-26 00:01:52,122] INFO - Epoch 3 | loss=2.6312 | valid recall@10=0.0426 | valid ndcg@10=0.0218 | 189.39s
+[2026-03-26 00:01:52,220] INFO - New best checkpoint saved at epoch 3
+[2026-03-26 00:05:01,790] INFO - Epoch 4 | loss=2.4695 | valid recall@10=0.0478 | valid ndcg@10=0.0246 | 189.57s
+[2026-03-26 00:05:01,888] INFO - New best checkpoint saved at epoch 4
+[2026-03-26 00:08:12,781] INFO - Epoch 5 | loss=2.3513 | valid recall@10=0.0548 | valid ndcg@10=0.0288 | 190.89s
+[2026-03-26 00:08:12,954] INFO - New best checkpoint saved at epoch 5
+[2026-03-26 00:11:22,662] INFO - Epoch 6 | loss=2.2542 | valid recall@10=0.0608 | valid ndcg@10=0.0317 | 189.71s
+[2026-03-26 00:11:22,771] INFO - New best checkpoint saved at epoch 6
+[2026-03-26 00:14:35,344] INFO - Epoch 7 | loss=2.1765 | valid recall@10=0.0639 | valid ndcg@10=0.0337 | 192.57s
+[2026-03-26 00:14:35,486] INFO - New best checkpoint saved at epoch 7
+[2026-03-26 00:17:45,292] INFO - Epoch 8 | loss=2.1135 | valid recall@10=0.0675 | valid ndcg@10=0.0354 | 189.80s
+[2026-03-26 00:17:45,398] INFO - New best checkpoint saved at epoch 8
+[2026-03-26 00:20:53,054] INFO - Epoch 9 | loss=2.0628 | valid recall@10=0.0709 | valid ndcg@10=0.0371 | 187.65s
+[2026-03-26 00:20:53,196] INFO - New best checkpoint saved at epoch 9
+[2026-03-26 00:24:01,785] INFO - Epoch 10 | loss=2.0178 | valid recall@10=0.0737 | valid ndcg@10=0.0385 | 188.59s
+[2026-03-26 00:24:01,876] INFO - New best checkpoint saved at epoch 10
+[2026-03-26 00:27:10,504] INFO - Epoch 11 | loss=1.9790 | valid recall@10=0.0764 | valid ndcg@10=0.0398 | 188.63s
+[2026-03-26 00:27:10,662] INFO - New best checkpoint saved at epoch 11
+[2026-03-26 00:30:42,258] INFO - Epoch 12 | loss=1.9444 | valid recall@10=0.0781 | valid ndcg@10=0.0409 | 211.59s
+[2026-03-26 00:30:42,396] INFO - New best checkpoint saved at epoch 12
+[2026-03-26 00:33:55,981] INFO - Epoch 13 | loss=1.9134 | valid recall@10=0.0815 | valid ndcg@10=0.0426 | 193.58s
+[2026-03-26 00:33:56,103] INFO - New best checkpoint saved at epoch 13
+[2026-03-26 00:37:11,656] INFO - Epoch 14 | loss=1.8851 | valid recall@10=0.0813 | valid ndcg@10=0.0427 | 195.55s
+[2026-03-26 00:37:11,969] INFO - New best checkpoint saved at epoch 14
+[2026-03-26 00:40:24,101] INFO - Epoch 15 | loss=1.8592 | valid recall@10=0.0841 | valid ndcg@10=0.0444 | 192.13s
+[2026-03-26 00:40:24,206] INFO - New best checkpoint saved at epoch 15
+[2026-03-26 00:43:44,040] INFO - Epoch 16 | loss=1.8371 | valid recall@10=0.0869 | valid ndcg@10=0.0457 | 199.83s
+[2026-03-26 00:43:44,147] INFO - New best checkpoint saved at epoch 16
+[2026-03-26 00:46:55,818] INFO - Epoch 17 | loss=1.8145 | valid recall@10=0.0876 | valid ndcg@10=0.0461 | 191.67s
+[2026-03-26 00:46:55,968] INFO - New best checkpoint saved at epoch 17
+[2026-03-26 00:50:06,938] INFO - Epoch 18 | loss=1.7940 | valid recall@10=0.0882 | valid ndcg@10=0.0468 | 190.97s
+[2026-03-26 00:50:07,067] INFO - New best checkpoint saved at epoch 18
+[2026-03-26 00:53:16,801] INFO - Epoch 19 | loss=1.7741 | valid recall@10=0.0893 | valid ndcg@10=0.0471 | 189.73s
+[2026-03-26 00:53:16,945] INFO - New best checkpoint saved at epoch 19
+[2026-03-26 00:56:43,151] INFO - Epoch 20 | loss=1.7563 | valid recall@10=0.0911 | valid ndcg@10=0.0482 | 206.20s
+[2026-03-26 00:56:43,281] INFO - New best checkpoint saved at epoch 20
+[2026-03-26 01:00:25,799] INFO - Epoch 21 | loss=1.7388 | valid recall@10=0.0926 | valid ndcg@10=0.0489 | 222.51s
+[2026-03-26 01:00:25,913] INFO - New best checkpoint saved at epoch 21
+[2026-03-26 01:04:05,070] INFO - Epoch 22 | loss=1.7206 | valid recall@10=0.0918 | valid ndcg@10=0.0484 | 219.15s
+[2026-03-26 01:07:42,379] INFO - Epoch 23 | loss=1.7058 | valid recall@10=0.0949 | valid ndcg@10=0.0500 | 217.30s
+[2026-03-26 01:07:42,557] INFO - New best checkpoint saved at epoch 23
+[2026-03-26 01:11:17,404] INFO - Epoch 24 | loss=1.6915 | valid recall@10=0.0940 | valid ndcg@10=0.0497 | 214.84s
+[2026-03-26 01:14:58,077] INFO - Epoch 25 | loss=1.6765 | valid recall@10=0.0961 | valid ndcg@10=0.0510 | 220.67s
+[2026-03-26 01:14:58,253] INFO - New best checkpoint saved at epoch 25
+[2026-03-26 01:18:34,992] INFO - Epoch 26 | loss=1.6610 | valid recall@10=0.0959 | valid ndcg@10=0.0506 | 216.73s
+[2026-03-26 01:22:15,456] INFO - Epoch 27 | loss=1.6462 | valid recall@10=0.0967 | valid ndcg@10=0.0516 | 220.46s
+[2026-03-26 01:22:15,571] INFO - New best checkpoint saved at epoch 27
+[2026-03-26 01:25:55,716] INFO - Epoch 28 | loss=1.6334 | valid recall@10=0.0978 | valid ndcg@10=0.0521 | 220.14s
+[2026-03-26 01:25:55,855] INFO - New best checkpoint saved at epoch 28
+[2026-03-26 01:29:40,700] INFO - Epoch 29 | loss=1.6200 | valid recall@10=0.0987 | valid ndcg@10=0.0525 | 224.84s
+[2026-03-26 01:29:40,838] INFO - New best checkpoint saved at epoch 29
+[2026-03-26 01:33:17,452] INFO - Epoch 30 | loss=1.6069 | valid recall@10=0.0977 | valid ndcg@10=0.0521 | 216.61s
+[2026-03-26 01:36:53,601] INFO - Epoch 31 | loss=1.5940 | valid recall@10=0.1000 | valid ndcg@10=0.0531 | 216.15s
+[2026-03-26 01:36:53,850] INFO - New best checkpoint saved at epoch 31
+[2026-03-26 01:40:30,550] INFO - Epoch 32 | loss=1.5804 | valid recall@10=0.1002 | valid ndcg@10=0.0536 | 216.70s
+[2026-03-26 01:40:30,680] INFO - New best checkpoint saved at epoch 32
+[2026-03-26 01:44:05,131] INFO - Epoch 33 | loss=1.5680 | valid recall@10=0.1003 | valid ndcg@10=0.0536 | 214.45s
+[2026-03-26 01:47:39,232] INFO - Epoch 34 | loss=1.5577 | valid recall@10=0.1005 | valid ndcg@10=0.0537 | 214.10s
+[2026-03-26 01:47:39,426] INFO - New best checkpoint saved at epoch 34
+[2026-03-26 01:51:13,938] INFO - Epoch 35 | loss=1.5466 | valid recall@10=0.1009 | valid ndcg@10=0.0540 | 214.51s
+[2026-03-26 01:51:14,074] INFO - New best checkpoint saved at epoch 35
+[2026-03-26 01:54:39,012] INFO - Epoch 36 | loss=1.5353 | valid recall@10=0.1014 | valid ndcg@10=0.0539 | 204.93s
+[2026-03-26 01:57:49,938] INFO - Epoch 37 | loss=1.5224 | valid recall@10=0.1021 | valid ndcg@10=0.0544 | 190.92s
+[2026-03-26 01:57:50,083] INFO - New best checkpoint saved at epoch 37
+[2026-03-26 02:01:10,926] INFO - Epoch 38 | loss=1.5138 | valid recall@10=0.1038 | valid ndcg@10=0.0553 | 200.84s
+[2026-03-26 02:01:11,235] INFO - New best checkpoint saved at epoch 38
+[2026-03-26 02:04:33,882] INFO - Epoch 39 | loss=1.5027 | valid recall@10=0.1032 | valid ndcg@10=0.0549 | 202.64s
+[2026-03-26 02:07:43,826] INFO - Epoch 40 | loss=1.4912 | valid recall@10=0.1027 | valid ndcg@10=0.0550 | 189.94s
+[2026-03-26 02:10:53,325] INFO - Epoch 41 | loss=1.4798 | valid recall@10=0.1028 | valid ndcg@10=0.0552 | 189.50s
+[2026-03-26 02:14:02,893] INFO - Epoch 42 | loss=1.4714 | valid recall@10=0.1046 | valid ndcg@10=0.0558 | 189.56s
+[2026-03-26 02:14:03,066] INFO - New best checkpoint saved at epoch 42
+[2026-03-26 02:17:12,768] INFO - Epoch 43 | loss=1.4601 | valid recall@10=0.1033 | valid ndcg@10=0.0553 | 189.70s
+[2026-03-26 02:20:20,297] INFO - Epoch 44 | loss=1.4523 | valid recall@10=0.1036 | valid ndcg@10=0.0554 | 187.52s
+[2026-03-26 02:23:25,703] INFO - Epoch 45 | loss=1.4413 | valid recall@10=0.1033 | valid ndcg@10=0.0552 | 185.40s
+[2026-03-26 02:26:29,971] INFO - Epoch 46 | loss=1.4326 | valid recall@10=0.1041 | valid ndcg@10=0.0553 | 184.26s
+[2026-03-26 02:29:36,213] INFO - Epoch 47 | loss=1.4218 | valid recall@10=0.1045 | valid ndcg@10=0.0558 | 186.24s
+[2026-03-26 02:29:36,320] INFO - New best checkpoint saved at epoch 47
+[2026-03-26 02:32:44,189] INFO - Epoch 48 | loss=1.4128 | valid recall@10=0.1043 | valid ndcg@10=0.0557 | 187.87s
+[2026-03-26 02:36:09,717] INFO - Epoch 49 | loss=1.4025 | valid recall@10=0.1039 | valid ndcg@10=0.0555 | 205.52s
+[2026-03-26 02:39:46,402] INFO - Epoch 50 | loss=1.3948 | valid recall@10=0.1041 | valid ndcg@10=0.0556 | 216.68s
+[2026-03-26 02:43:22,570] INFO - Epoch 51 | loss=1.3858 | valid recall@10=0.1043 | valid ndcg@10=0.0557 | 216.16s
+[2026-03-26 02:46:59,174] INFO - Epoch 52 | loss=1.3759 | valid recall@10=0.1050 | valid ndcg@10=0.0559 | 216.60s
+[2026-03-26 02:46:59,374] INFO - New best checkpoint saved at epoch 52
+[2026-03-26 02:50:31,665] INFO - Epoch 53 | loss=1.3683 | valid recall@10=0.1057 | valid ndcg@10=0.0566 | 212.29s
+[2026-03-26 02:50:31,784] INFO - New best checkpoint saved at epoch 53
+[2026-03-26 02:54:08,459] INFO - Epoch 54 | loss=1.3572 | valid recall@10=0.1053 | valid ndcg@10=0.0563 | 216.67s
+[2026-03-26 02:57:41,746] INFO - Epoch 55 | loss=1.3485 | valid recall@10=0.1051 | valid ndcg@10=0.0560 | 213.28s
+[2026-03-26 03:01:15,996] INFO - Epoch 56 | loss=1.3395 | valid recall@10=0.1045 | valid ndcg@10=0.0558 | 214.24s
+[2026-03-26 03:04:50,620] INFO - Epoch 57 | loss=1.3333 | valid recall@10=0.1048 | valid ndcg@10=0.0560 | 214.62s
+[2026-03-26 03:08:23,918] INFO - Epoch 58 | loss=1.3244 | valid recall@10=0.1048 | valid ndcg@10=0.0560 | 213.30s
+[2026-03-26 03:11:55,070] INFO - Epoch 59 | loss=1.3138 | valid recall@10=0.1045 | valid ndcg@10=0.0559 | 211.15s
+[2026-03-26 03:15:27,142] INFO - Epoch 60 | loss=1.3074 | valid recall@10=0.1043 | valid ndcg@10=0.0558 | 212.07s
+[2026-03-26 03:19:00,165] INFO - Epoch 61 | loss=1.3006 | valid recall@10=0.1047 | valid ndcg@10=0.0560 | 213.02s
+[2026-03-26 03:19:00,166] INFO - Early stopping triggered after 8 unimproved epochs.
+[2026-03-26 03:19:46,445] INFO - Best epoch: 53 | valid={'recall@10': 0.1057385871973998, 'ndcg@10': 0.056614262664403406, 'num_users': 94762}
+[2026-03-26 03:19:46,445] INFO - Test metrics: {'recall@10': 0.0908064414005614, 'ndcg@10': 0.04929232311474705, 'num_users': 94762}

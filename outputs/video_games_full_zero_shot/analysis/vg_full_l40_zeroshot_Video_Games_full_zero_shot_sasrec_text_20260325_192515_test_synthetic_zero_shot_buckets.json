@@ -1,0 +1,8 @@
+[
+  {
+    "bucket": "0(zero_shot_items)",
+    "count": 1369,
+    "recall@10": 0.0,
+    "ndcg@10": 0.0
+  }
+]
